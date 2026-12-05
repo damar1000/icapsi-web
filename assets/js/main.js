@@ -16,8 +16,7 @@
     els.m.textContent = pad(Math.floor(diff / 60000) % 60);
     els.s.textContent = pad(Math.floor(diff / 1000) % 60);
   }
-  tick();
-  setInterval(tick, 1000);
+  if (els.d) { tick(); setInterval(tick, 1000); }
 
   // Header background on scroll
   var header = document.querySelector('.site-header');
