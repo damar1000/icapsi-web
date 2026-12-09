@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 430" role="img" aria-label="Dr. Kenji Takahashi">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141F2E"/>
+      <stop offset="100%" stop-color="#334B66"/>
+    </linearGradient>
+    <radialGradient id="glow3" cx="72%" cy="24%" r="55%">
+      <stop offset="0%" stop-color="#D29E56" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#D29E56" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="430" fill="url(#bg3)"/>
+  <rect width="400" height="430" fill="url(#glow3)"/>
+  <g stroke="#9AB7D4" stroke-opacity="0.22" stroke-width="1.2" fill="none">
+    <circle cx="330" cy="86" r="3" fill="#9AB7D4" fill-opacity="0.4"/>
+    <circle cx="294" cy="64" r="2.5" fill="#9AB7D4" fill-opacity="0.4"/>
+    <circle cx="348" cy="130" r="2.5" fill="#9AB7D4" fill-opacity="0.4"/>
+    <path d="M294 64 L330 86 L348 130"/>
+  </g>
+  <!-- Jacket -->
+  <path d="M52 430 C56 334 112 298 200 298 C288 298 344 334 348 430 Z" fill="#2A3E57"/>
+  <path d="M168 300 L200 364 L232 300 Z" fill="#E8EFF7"/>
+  <path d="M150 304 L182 368 L168 300 Z" fill="#172332"/>
+  <path d="M250 304 L218 368 L232 300 Z" fill="#172332"/>
+  <!-- Neck & Head -->
+  <rect x="174" y="250" width="52" height="56" rx="18" fill="#E3C1A6"/>
+  <ellipse cx="200" cy="182" rx="62" ry="76" fill="#ECCBB0"/>
+  <!-- Hair -->
+  <path d="M137 166 C135 112 164 90 202 90 C244 90 266 114 263 166 C255 136 232 122 200 124 C168 126 146 140 137 166 Z" fill="#1B222C"/>
+  <!-- Smile -->
+  <path d="M185 222 Q200 230 215 222" stroke="#A6745A" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="200" cy="182" r="138" fill="none" stroke="#E8C48B" stroke-opacity="0.22" stroke-width="1.5"/>
+</svg>

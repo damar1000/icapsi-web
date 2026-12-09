@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 430" role="img" aria-label="Dr. Ratna Sari Dewi">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1F3044"/>
+      <stop offset="100%" stop-color="#516E91"/>
+    </linearGradient>
+    <radialGradient id="glow4" cx="30%" cy="22%" r="58%">
+      <stop offset="0%" stop-color="#D29E56" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#D29E56" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="430" fill="url(#bg4)"/>
+  <rect width="400" height="430" fill="url(#glow4)"/>
+  <g stroke="#E8C48B" stroke-opacity="0.2" stroke-width="1.2" fill="none">
+    <circle cx="80" cy="88" r="3" fill="#E8C48B" fill-opacity="0.4"/>
+    <circle cx="118" cy="64" r="2.5" fill="#E8C48B" fill-opacity="0.4"/>
+    <path d="M80 88 L118 64"/>
+  </g>
+  <!-- Hijab outer drape -->
+  <path d="M114 210 C112 120 148 86 200 86 C252 86 288 120 286 210 L294 316 C265 344 135 344 106 316 Z" fill="#3A506B"/>
+  <!-- Blazer -->
+  <path d="M54 430 C58 336 112 302 200 302 C288 302 342 336 346 430 Z" fill="#182433"/>
+  <!-- Hijab inner drape over chest -->
+  <path d="M138 258 C154 328 176 348 200 348 C224 348 246 328 262 258 C240 278 160 278 138 258 Z" fill="#5B7A9E"/>
+  <!-- Gold brooch accent -->
+  <circle cx="200" cy="316" r="6" fill="#D29E56"/>
+  <!-- Face -->
+  <ellipse cx="200" cy="186" rx="56" ry="70" fill="#E5C1A5"/>
+  <!-- Smile -->
+  <path d="M184 222 Q200 232 216 222" stroke="#A6745A" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="200" cy="186" r="138" fill="none" stroke="#E8C48B" stroke-opacity="0.22" stroke-width="1.5"/>
+</svg>

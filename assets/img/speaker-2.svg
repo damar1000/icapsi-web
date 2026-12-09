@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 430" role="img" aria-label="Prof. Elena Lindqvist">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#223246"/>
+      <stop offset="100%" stop-color="#4A6585"/>
+    </linearGradient>
+    <radialGradient id="glow2" cx="25%" cy="20%" r="58%">
+      <stop offset="0%" stop-color="#E8C48B" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#E8C48B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="430" fill="url(#bg2)"/>
+  <rect width="400" height="430" fill="url(#glow2)"/>
+  <g stroke="#E8C48B" stroke-opacity="0.2" stroke-width="1.2" fill="none">
+    <circle cx="72" cy="82" r="3" fill="#E8C48B" fill-opacity="0.4"/>
+    <circle cx="112" cy="54" r="2.5" fill="#E8C48B" fill-opacity="0.4"/>
+    <circle cx="52" cy="126" r="2.5" fill="#E8C48B" fill-opacity="0.4"/>
+    <path d="M72 82 L112 54 M72 82 L52 126"/>
+  </g>
+  <!-- Hair back -->
+  <path d="M126 175 C120 110 154 84 200 84 C246 84 280 110 274 175 L282 278 C262 292 246 286 238 265 L162 265 C154 286 138 292 118 278 Z" fill="#8E6743"/>
+  <!-- Blazer -->
+  <path d="M56 430 C60 334 114 300 200 300 C286 300 340 334 344 430 Z" fill="#1C2A3B"/>
+  <path d="M164 300 L200 368 L236 300 Z" fill="#EEF3F9"/>
+  <circle cx="200" cy="316" r="5" fill="#D29E56"/>
+  <!-- Neck & Head -->
+  <rect x="176" y="252" width="48" height="56" rx="18" fill="#E9C7B0"/>
+  <ellipse cx="200" cy="184" rx="60" ry="74" fill="#F2D2BC"/>
+  <!-- Hair front -->
+  <path d="M138 172 C142 120 172 104 204 106 C236 108 260 128 262 172 C248 142 226 130 198 134 C172 138 152 150 138 172 Z" fill="#A37850"/>
+  <!-- Smile -->
+  <path d="M184 222 Q200 232 216 222" stroke="#B67E68" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="200" cy="184" r="138" fill="none" stroke="#E8C48B" stroke-opacity="0.22" stroke-width="1.5"/>
+</svg>

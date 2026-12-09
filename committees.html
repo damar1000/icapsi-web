@@ -4,21 +4,27 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Committees | ICAPSI 2027</title>
-  <meta name="description" content="Organizing committee of ICAPSI 2027 — International Conference on Algorithms, Processing, Systems, and Informatics, 5–6 November 2027, Yogyakarta, Indonesia.">
+  <meta name="description" content="Organizing committee of ICAPSI 2027 — International Conference on Automation, Processing, Systems, and Informatics, 5–6 November 2027, Yogyakarta, Indonesia.">
   <link rel="icon" type="image/png" href="assets/img/logo-apsi.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    (function(){try{if(localStorage.getItem('icapsi-theme')==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}})();
+  </script>
 </head>
 <body>
+  <canvas id="webgl-world" aria-hidden="true"></canvas>
 
   <!-- ============ HEADER ============ -->
   <header class="site-header" id="top">
     <div class="container nav-wrap">
       <a href="index.html" class="brand" aria-label="ICAPSI 2027 home">
-        <span class="brand-mark">IC<span class="a">A</span><span class="p">P</span><span class="s">S</span><span class="i">I</span></span>
-        <span class="brand-year">2027</span>
+        <span class="brand-pill">
+          <img src="icapsi-logo.png" alt="ICAPSI Logo" class="brand-logo">
+          <span class="brand-year">2027</span>
+        </span>
       </a>
       <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
         <span></span><span></span><span></span>
@@ -34,6 +40,10 @@
         <a href="index.html#venue">Venue</a>
         <a href="index.html#contact">Contact</a>
         <a href="index.html#submission" class="btn btn-sm btn-accent">Submit Paper</a>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to light mode" title="Switch theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.5a1 1 0 0 1 1 1V7a1 1 0 1 1-2 0V5.5a1 1 0 0 1 1-1zm0 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zm7.5-3.5a1 1 0 0 1-1 1H17a1 1 0 1 1 0-2h1.5a1 1 0 0 1 1 1zM7 12a1 1 0 0 1-1 1H4.5a1 1 0 1 1 0-2H6a1 1 0 0 1 1 1zm10.3-5.3a1 1 0 0 1 0 1.4l-1.06 1.06a1 1 0 1 1-1.42-1.42l1.06-1.06a1 1 0 0 1 1.42 0zM9.18 14.82a1 1 0 0 1 0 1.42L8.12 17.3a1 1 0 1 1-1.42-1.42l1.06-1.06a1 1 0 0 1 1.42 0zm8.12 2.48a1 1 0 0 1-1.42 0l-1.06-1.06a1 1 0 0 1 1.42-1.42l1.06 1.06a1 1 0 0 1 0 1.42zM9.18 9.18a1 1 0 0 1-1.42 0L6.7 8.12A1 1 0 1 1 8.12 6.7l1.06 1.06a1 1 0 0 1 0 1.42zM12 16a1 1 0 0 1 1 1v1.5a1 1 0 1 1-2 0V17a1 1 0 0 1 1-1z"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.35 14.12A8.5 8.5 0 0 1 9.88 3.65a.75.75 0 0 0-.96-.93A10 10 0 1 0 21.28 15.08a.75.75 0 0 0-.93-.96z"/></svg>
+        </button>
       </nav>
     </div>
   </header>
@@ -41,9 +51,9 @@
   <!-- ============ PAGE HERO ============ -->
   <section class="hero page-hero">
     <div class="hero-bg" aria-hidden="true">
-      <span class="blob b1"></span><span class="grid"></span>
+      <span class="blob b1" data-parallax="-0.15"></span><span class="grid"></span>
     </div>
-    <div class="container hero-inner">
+    <div class="container hero-inner" data-parallax="0.06">
       <p class="breadcrumb"><a href="index.html">Home</a> <span>/</span> Committees</p>
       <h1 class="page-title">Organizing Committee</h1>
       <p class="page-sub">ICAPSI 2027 · 5–6 November 2027 · Yogyakarta, Indonesia</p>
@@ -61,24 +71,24 @@
 
       <table class="cmt">
         <thead><tr><th>Conference Chair</th></tr></thead>
-        <tbody><tr><td>Prof. Slamet Riyadi</td></tr></tbody>
+        <tbody><tr><td>Prof. Slamet Riyadi (UMY)</td></tr></tbody>
       </table>
 
       <table class="cmt">
         <thead><tr><th>Co-Chair</th></tr></thead>
-        <tbody><tr><td>Dr. Cahya Damarjati</td></tr></tbody>
+        <tbody><tr><td>Dr. Cahya Damarjati (UMY)</td></tr></tbody>
       </table>
 
       <table class="cmt">
         <thead><tr><th>Technical Program Chair</th></tr></thead>
         <tbody>
-          <tr><td>Dr. Dedi Gunawan <span class="tag">Chair</span></td></tr>
-          <tr><td>Widi Widayat, M.Eng.</td></tr>
-          <tr><td>Dr. Dewi Pramudi Ismi</td></tr>
-          <tr><td>Dr. Nurwahyu Alamsyah</td></tr>
-          <tr><td>Muhammad Syahriandi Adhantoro, M.Kom.</td></tr>
-          <tr><td>Aila Gema Safitri, M.T.</td></tr>
-          <tr><td>Muliyono, M.Kom.</td></tr>
+          <tr><td>Dr. Dedi Gunawan (UMS) <span class="tag">Chair</span></td></tr>
+          <tr><td>Widi Widayat, M.Eng. (UMS)</td></tr>
+          <tr><td>Dr. Dewi Pramudi Ismi (UAD)</td></tr>
+          <tr><td>Dr. Nurwahyu Alamsyah (UMY)</td></tr>
+          <tr><td>Muhammad Syahriandi Adhantoro, M.Kom. (UMS)</td></tr>
+          <tr><td>Aila Gema Safitri, M.T. (UM Bandung)</td></tr>
+          <tr><td>Muliyono, M.Kom. (UMSB)</td></tr>
         </tbody>
       </table>
 
@@ -95,17 +105,17 @@
       <table class="cmt">
         <thead><tr><th>Treasurer</th></tr></thead>
         <tbody>
-          <tr><td>Assoc. Prof. Dr. Hindayati Mustafidah</td></tr>
-          <tr><td>Tikaridha Hardiani, M.Eng.</td></tr>
+          <tr><td>Assoc. Prof. Dr. Hindayati Mustafidah (UMP)</td></tr>
+          <tr><td>Tikaridha Hardiani, M.Eng. (UNISA Yogyakarta)</td></tr>
         </tbody>
       </table>
 
       <table class="cmt">
         <thead><tr><th>Secretariat</th></tr></thead>
         <tbody>
-          <tr><td>Assoc. Prof. Agus Setiawan, M.Eng.</td></tr>
-          <tr><td>Agung Pambudi, M.Cs.</td></tr>
-          <tr><td>Assoc. Prof. Esi Putri Silmina</td></tr>
+          <tr><td>Assoc. Prof. Agus Setiawan, M.Eng. (UNIMMA)</td></tr>
+          <tr><td>Agung Pambudi, M.Cs. (UMMI)</td></tr>
+          <tr><td>Assoc. Prof. Esi Putri Silmina (UNISA Yogyakarta)</td></tr>
         </tbody>
       </table>
 
@@ -120,11 +130,18 @@
   <!-- ============ FOOTER ============ -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>Copyright &copy; 2026–2027 International Conference on Algorithms, Processing, Systems, and Informatics (ICAPSI). Organized by APSI.</p>
-      <a href="#top" class="to-top">Back to top ↑</a>
+      <div class="footer-brand">
+        <span class="footer-logo-pill"><img src="icapsi-logo.png" alt="ICAPSI"></span>
+        <p>Copyright &copy; 2026–2027 International Conference on Automation, Processing, Systems, and Informatics (ICAPSI). Organized by APSI-PTMA.</p>
+      </div>
     </div>
   </footer>
 
-  <script src="assets/js/main.js"></script>
+  <button type="button" class="to-top" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l-7 7 1.4 1.4L11 8.8V19h2V8.8l4.6 4.6L19 12z"/></svg>
+  </button>
+
+  <script src="https://unpkg.com/three@0.160.0/build/three.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
 </body>
 </html>

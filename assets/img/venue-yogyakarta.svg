@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Yogyakarta Convention Venue Illustration">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0D1520"/>
+      <stop offset="55%" stop-color="#223246"/>
+      <stop offset="100%" stop-color="#3A506B"/>
+    </linearGradient>
+    <radialGradient id="sunset" cx="50%" cy="68%" r="55%">
+      <stop offset="0%" stop-color="#D29E56" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#D29E56" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#D29E56" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5B7A9E" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#172332" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <rect width="800" height="600" fill="url(#sunset)"/>
+  <!-- Distant Merapi silhouette -->
+  <path d="M0 420 L160 360 L290 270 L420 355 L610 380 L800 340 L800 460 L0 460 Z" fill="#1A283A" opacity="0.65"/>
+  <!-- Subtle constellation stars -->
+  <g fill="#E8C48B" opacity="0.55">
+    <circle cx="110" cy="95" r="2"/><circle cx="240" cy="65" r="1.5"/>
+    <circle cx="540" cy="80" r="2"/><circle cx="670" cy="120" r="1.5"/>
+    <circle cx="410" cy="52" r="1.8"/><circle cx="720" cy="60" r="2"/>
+  </g>
+  <!-- Grand Convention Hall Silhouette -->
+  <rect x="90" y="340" width="620" height="160" rx="8" fill="#141F2E" stroke="#D29E56" stroke-opacity="0.45" stroke-width="1.5"/>
+  <!-- Javanese-inspired sweeping modern roof -->
+  <path d="M60 345 Q400 250 740 345 L710 358 Q400 275 90 358 Z" fill="#223246" stroke="#E8C48B" stroke-width="2"/>
+  <path d="M180 318 Q400 218 620 318 L600 326 Q400 236 200 326 Z" fill="#3A506B" stroke="#D29E56" stroke-width="1.5"/>
+  <!-- Illuminated Glass Atrium -->
+  <rect x="210" y="365" width="380" height="135" fill="url(#glass)" stroke="#E8C48B" stroke-opacity="0.5"/>
+  <g stroke="#E8C48B" stroke-opacity="0.35" stroke-width="1.2">
+    <line x1="286" y1="365" x2="286" y2="500"/>
+    <line x1="362" y1="365" x2="362" y2="500"/>
+    <line x1="438" y1="365" x2="438" y2="500"/>
+    <line x1="514" y1="365" x2="514" y2="500"/>
+    <line x1="210" y1="420" x2="590" y2="420"/>
+  </g>
+  <!-- Warm golden interior glow -->
+  <rect x="225" y="435" width="350" height="65" fill="#D29E56" opacity="0.22"/>
+  <!-- Reflecting pool / plaza -->
+  <rect x="0" y="500" width="800" height="100" fill="#0D1520"/>
+  <rect x="190" y="518" width="420" height="58" rx="4" fill="#172332" stroke="#5B7A9E" stroke-opacity="0.35"/>
+  <rect x="240" y="528" width="320" height="6" rx="3" fill="#D29E56" opacity="0.35"/>
+</svg>

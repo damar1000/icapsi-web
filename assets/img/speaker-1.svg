@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 430" role="img" aria-label="Prof. Dr. Hendra Wijaya">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1A283A"/>
+      <stop offset="100%" stop-color="#3A506B"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="75%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#D29E56" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#D29E56" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="suit1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#223246"/>
+      <stop offset="100%" stop-color="#111A26"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="430" fill="url(#bg1)"/>
+  <rect width="400" height="430" fill="url(#glow1)"/>
+  <g stroke="#E8C48B" stroke-opacity="0.18" stroke-width="1.2" fill="none">
+    <circle cx="320" cy="70" r="3.5" fill="#E8C48B" fill-opacity="0.35"/>
+    <circle cx="360" cy="120" r="2.5" fill="#E8C48B" fill-opacity="0.35"/>
+    <circle cx="285" cy="115" r="2.5" fill="#E8C48B" fill-opacity="0.35"/>
+    <path d="M320 70 L360 120 L285 115 Z"/>
+  </g>
+  <!-- Shoulders & Suit -->
+  <path d="M48 430 C52 332 108 296 200 296 C292 296 348 332 352 430 Z" fill="url(#suit1)"/>
+  <path d="M162 298 L200 375 L238 298 Z" fill="#F4F7FB"/>
+  <path d="M192 315 L200 375 L208 315 L200 304 Z" fill="#D29E56"/>
+  <!-- Neck -->
+  <rect x="174" y="250" width="52" height="58" rx="18" fill="#D9B294"/>
+  <!-- Head -->
+  <ellipse cx="200" cy="184" rx="64" ry="78" fill="#E2BEA2"/>
+  <!-- Hair -->
+  <path d="M136 168 C136 112 164 94 202 94 C242 94 266 116 264 168 C258 138 238 126 202 126 C168 126 144 138 136 168 Z" fill="#2A3442"/>
+  <!-- Glasses -->
+  <g stroke="#D29E56" stroke-width="3.2" fill="rgba(255,255,255,0.08)">
+    <rect x="155" y="168" width="38" height="24" rx="7"/>
+    <rect x="207" y="168" width="38" height="24" rx="7"/>
+    <line x1="193" y1="178" x2="207" y2="178"/>
+  </g>
+  <!-- Subtle features -->
+  <path d="M185 224 Q200 233 215 224" stroke="#9C6B50" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="200" cy="184" r="138" fill="none" stroke="#E8C48B" stroke-opacity="0.22" stroke-width="1.5"/>
+</svg>
