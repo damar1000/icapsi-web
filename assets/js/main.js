@@ -74,6 +74,25 @@
     });
   }
 
+  // Batch 1 / Batch 2 Timeline Switcher
+  var batchTabs = document.querySelectorAll('.batch-tab');
+  var timelineList = document.getElementById('timeline-list');
+  if (batchTabs.length && timelineList) {
+    batchTabs.forEach(function (tab) {
+      tab.addEventListener('click', function () {
+        var batch = tab.getAttribute('data-batch');
+        batchTabs.forEach(function (t) {
+          var active = t === tab;
+          t.classList.toggle('active', active);
+          t.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+        timelineList.querySelectorAll('[data-b1][data-b2]').forEach(function (el) {
+          el.textContent = el.getAttribute('data-b' + batch);
+        });
+      });
+    });
+  }
+
   // Smooth Back to Top (works reliably even with fixed header)
   document.querySelectorAll('.to-top').forEach(function (btn) {
     btn.addEventListener('click', function (e) {

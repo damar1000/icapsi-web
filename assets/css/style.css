@@ -595,13 +595,16 @@ p + p { margin-top: 1rem; }
 .venue-overlay small { color: var(--gold-light); font-size: .8rem; }
 
 /* ---------- Organizer & Partners ---------- */
-.organizer { display: flex; align-items: center; gap: 2.5rem; max-width: 920px; margin: 0 auto; }
-.org-logos { flex: 0 0 300px; display: flex; flex-direction: column; gap: 1rem; }
+.organizer { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 1.8rem; max-width: 780px; margin: 0 auto; }
+.org-logos {
+  display: flex; flex-direction: row; justify-content: center; align-items: stretch; gap: 1.4rem; flex-wrap: wrap; width: 100%;
+}
 .org-logo {
-  background: rgba(248, 251, 255, .96); padding: 1.4rem 1.6rem; border-radius: var(--radius);
+  flex: 0 1 240px; height: 100px; display: grid; place-items: center;
+  background: rgba(248, 251, 255, .96); padding: 1.1rem 1.5rem; border-radius: var(--radius);
   box-shadow: var(--shadow-3d); border: 1px solid rgba(210, 158, 86, .45);
 }
-.org-logo img { margin-inline: auto; max-height: 72px; width: auto; object-fit: contain; }
+.org-logo img { margin-inline: auto; max-height: 62px; width: auto; object-fit: contain; }
 .organizer p { color: var(--muted); }
 .organizer strong { color: var(--white); }
 .partners { text-align: center; margin-top: 3.5rem; }
@@ -1041,3 +1044,96 @@ html[data-theme="light"] {
   color: var(--gold-dark);
   box-shadow: 0 10px 26px rgba(34, 50, 70, .14);
 }
+
+/* ---------- Conference Theme Subtitle & Important Dates Batches ---------- */
+.theme-id {
+  font-size: .92rem; color: var(--gold-light); font-style: italic; margin-top: .25rem;
+}
+[data-theme="light"] .theme-id { color: var(--gold-dark); }
+
+.dates-batches {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.8rem;
+  perspective: 1400px; transform-style: preserve-3d;
+}
+.batch-card {
+  position: relative; overflow: hidden;
+  padding: 2rem 1.8rem; border-radius: 22px;
+  background: var(--glass); backdrop-filter: blur(18px);
+  border: 1px solid rgba(154, 183, 212, .24);
+  box-shadow: var(--shadow-3d);
+}
+.batch-card::before {
+  content: ""; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: linear-gradient(90deg, transparent, var(--gold), rgba(154, 183, 212, .7), transparent);
+}
+.batch-head {
+  display: flex; align-items: center; gap: .85rem; margin-bottom: 1.35rem;
+  transform: translateZ(20px);
+}
+.batch-badge {
+  padding: .28rem .85rem; border-radius: 999px;
+  font-family: "Space Grotesk", sans-serif; font-size: .78rem; font-weight: 700;
+  letter-spacing: .1em; text-transform: uppercase;
+  background: linear-gradient(135deg, var(--gold-light), var(--gold));
+  color: var(--navy-deep);
+}
+.batch-head h3 { font-size: 1.2rem; }
+.batch-list { list-style: none; display: flex; flex-direction: column; gap: .75rem; transform: translateZ(16px); }
+.batch-list li {
+  display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+  padding: .85rem 1.05rem; border-radius: 12px;
+  background: rgba(9, 16, 26, .36); border: 1px solid rgba(154, 183, 212, .14);
+}
+.batch-list .t-label { padding-right: 0; font-size: .92rem; }
+.batch-list .t-date { white-space: nowrap; font-size: .92rem; }
+
+.conf-date-banner {
+  margin-top: 1.8rem; padding: 1.4rem 2rem; border-radius: 18px;
+  background: linear-gradient(135deg, rgba(210, 158, 86, .28), rgba(30, 46, 66, .94));
+  border: 1px solid var(--gold);
+  box-shadow: 0 20px 50px rgba(210, 158, 86, .22), var(--shadow-3d);
+  display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap;
+}
+.conf-date-banner .t-label { font-size: 1.08rem; font-weight: 700; color: var(--white); padding-right: 0; }
+.conf-date-banner .t-date { font-size: 1.15rem; color: var(--gold-light); }
+
+@media (max-width: 900px) {
+  .dates-batches { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .batch-list li { flex-direction: column; align-items: flex-start; gap: .25rem; }
+}
+
+[data-theme="light"] .batch-card {
+  background: linear-gradient(145deg, rgba(255, 255, 255, .9), rgba(241, 246, 252, .95));
+  border-color: rgba(58, 80, 107, .18);
+}
+[data-theme="light"] .batch-list li {
+  background: rgba(58, 80, 107, .06);
+  border-color: rgba(58, 80, 107, .14);
+}
+[data-theme="light"] .conf-date-banner {
+  background: linear-gradient(145deg, rgba(232, 196, 139, .32), rgba(255, 255, 255, .96));
+}
+[data-theme="light"] .conf-date-banner .t-label { color: #172536; }
+[data-theme="light"] .conf-date-banner .t-date { color: var(--gold-dark); }
+
+/* ---------- Batch Tabs for Serpentine Animated Timeline ---------- */
+.batch-tabs {
+  display: flex; justify-content: center; gap: .75rem; margin: -1.2rem auto 2rem;
+}
+.batch-tab {
+  padding: .58rem 1.55rem; border-radius: 999px; cursor: pointer;
+  font-family: "Space Grotesk", sans-serif; font-size: .88rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+  background: var(--glass); color: var(--muted);
+  border: 1px solid var(--line);
+  transition: background .22s, color .22s, border-color .22s, transform .2s, box-shadow .22s;
+}
+.batch-tab:hover { color: var(--white); border-color: rgba(232, 196, 139, .45); transform: translateY(-2px); }
+.batch-tab.active {
+  background: linear-gradient(135deg, var(--gold-light), var(--gold));
+  color: var(--navy-deep); border-color: transparent;
+  box-shadow: var(--glow-gold);
+}
+[data-theme="light"] .batch-tab:hover { color: #172536; }
+[data-theme="light"] .batch-tab.active { color: var(--navy-deep); }
